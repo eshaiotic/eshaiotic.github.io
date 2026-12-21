@@ -29,7 +29,7 @@
     "hexo-server": "^3.0.0",
     "hexo-theme-landscape": "^1.1.0",
     "lodash": "^4.17.23",
-    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-footnote": "^4.1.0",
     "sass-migrator": "^2.5.7"
   }
 }
